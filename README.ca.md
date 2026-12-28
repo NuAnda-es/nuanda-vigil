@@ -137,7 +137,16 @@ En català, castellà, italià i anglès.
 
 ## Novetats
 
-**Versió actual: 0.18.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.19.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.19.0
+
+- Bloqueig amb PIN: Vigil es bloca sol després del temps que tu triïs.
+- Centre d’avisos amb el resultat de cada enviament. Tu decideixes a partir de quina gravetat els vols rebre, també a les teves eines mitjançant un webhook signat.
+- Treballa amb un client cada vegada, sense barrejar-ne les dades amb les dels altres.
+- Preferits, etiquetes i pàgina d’inici a la teva mida.
+- Finestres de manteniment, setmanals o d’una sola vegada.
+- Els controls interromputs continuen on eren, també en llocs web molt grans. A més, pots desar una còpia xifrada de la configuració i recuperar-la.
 
 ### 0.18.0
 
@@ -155,15 +164,6 @@ En català, castellà, italià i anglès.
 - Servidor: revisa les regles del tallafoc, l’espai, la memòria i la càrrega.
 - Bases de dades: ara també SQLite, procediments emmagatzemats, taules malmeses i canvis bruscos d’usuaris o continguts.
 - La còpia de seguretat continua encara que l’antivirus elimini un fitxer infectat, i et diu quin falta.
-
-### 0.16.0
-
-- Demo de 72 hores per a un web, amb dues anàlisis. Sense targeta i sense renovació.
-- Provat al nostre laboratori amb instal·lacions reals de Joomla 3, 4, 5 i 6: als webs nets no va marcar cap fitxer per error.
-- Reconeix els fitxers d’una actualització oficial de Joomla i els agrupa, perquè els aprovis tots junts.
-- Més controls a la base de dades de Joomla: superusuaris ocults, permisos i grups.
-- Troba còpies oblidades del fitxer de configuració amb la contrasenya a dins.
-- Colors nous: tema fosc en negre i taronja i tema clar renovat, triats perquè els textos i els gràfics es llegeixin bé.
 
 ## Has trobat un error o vols una funció?
 

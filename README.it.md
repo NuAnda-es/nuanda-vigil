@@ -142,7 +142,16 @@ In italiano, spagnolo, catalano e inglese.
 
 ## Novità
 
-**Versione attuale: 0.18.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.19.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.19.0
+
+- Blocco con PIN: Vigil si blocca da solo dopo il tempo che scegli tu.
+- Centro notifiche con l’esito di ogni avviso. Decidi tu da quale gravità riceverli, anche nei tuoi strumenti tramite un webhook firmato.
+- Lavori con un cliente per volta, senza mescolare i suoi dati con quelli degli altri.
+- Preferiti, etichette e pagina iniziale su misura.
+- Finestre di manutenzione, settimanali o una volta sola.
+- I controlli interrotti riprendono da dove erano, anche nei siti molto grandi. Inoltre puoi salvare una copia cifrata delle configurazioni e ripristinarla.
 
 ### 0.18.0
 
@@ -160,15 +169,6 @@ In italiano, spagnolo, catalano e inglese.
 - Server: controlla le regole del firewall, lo spazio, la memoria e il carico.
 - Database: ora anche SQLite, stored procedure, tabelle danneggiate e variazioni improvvise di utenti o contenuti.
 - La copia di sicurezza prosegue anche se l’antivirus elimina un file infetto, e ti dice quale manca.
-
-### 0.16.0
-
-- Demo di 72 ore per un sito, con due scansioni. Niente carta e nessun rinnovo.
-- Provato nel nostro laboratorio con installazioni vere di Joomla 3, 4, 5 e 6: sui siti puliti non ha segnalato nessun file per errore.
-- Riconosce i file di un aggiornamento ufficiale di Joomla e li raggruppa, così li approvi tutti insieme.
-- Più controlli nel database di Joomla: super utenti nascosti, permessi e gruppi.
-- Trova le copie dimenticate del file di configurazione con la password dentro.
-- Colori nuovi: tema scuro in nero e arancione e tema chiaro rinnovato, scelti perché testi e grafici si leggano bene.
 
 ## Hai trovato un errore o vuoi una funzione?
 

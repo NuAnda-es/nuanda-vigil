@@ -1,5 +1,14 @@
 # Novedades de NuAnda Vigil
 
+## 0.19.0
+
+- Bloqueo con PIN: Vigil se bloquea solo después del tiempo que tú elijas.
+- Centro de avisos con el resultado de cada envío. Tú decides a partir de qué gravedad quieres recibirlos, también en tus propias herramientas mediante un webhook firmado.
+- Trabaja con un cliente cada vez, sin mezclar sus datos con los de los demás.
+- Favoritos, etiquetas y página de inicio a tu medida.
+- Ventanas de mantenimiento, semanales o de una sola vez.
+- Los controles interrumpidos siguen donde estaban, también en sitios muy grandes. Además, puedes guardar una copia cifrada de la configuración y recuperarla.
+
 ## 0.18.0
 
 - Junto a cada aviso está la solución: el enlace oficial y, cuando es posible, la actualización con un clic. Funciona con plugins y temas de WordPress y con bibliotecas JavaScript como jQuery.
