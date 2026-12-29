@@ -1,5 +1,12 @@
 # Novità di NuAnda Vigil
 
+## 0.20.0
+
+- I file che VirusTotal non conosce si possono inviare per una nuova scansione (con chiave Premium; senza chiave Vigil prepara il file e apre la pagina di caricamento).
+- Nuovo controllo delle cifrature superate del server.
+- I file di prima si salvano sul computer.
+- Meno falsi allarmi.
+
 ## 0.19.0
 
 - Blocco con PIN: Vigil si blocca da solo dopo il tempo che scegli tu.

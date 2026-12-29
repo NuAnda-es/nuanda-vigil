@@ -1,5 +1,12 @@
 # Novetats de NuAnda Vigil
 
+## 0.20.0
+
+- Els fitxers que VirusTotal no coneix es poden enviar per a una nova anàlisi (amb clau Premium; sense clau, Vigil prepara el fitxer i obre la pàgina de càrrega).
+- Nou control dels xifratges obsolets del servidor.
+- Els fitxers anteriors es desen a l’ordinador.
+- Menys falses alarmes.
+
 ## 0.19.0
 
 - Bloqueig amb PIN: Vigil es bloca sol després del temps que tu triïs.

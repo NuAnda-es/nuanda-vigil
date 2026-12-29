@@ -1,5 +1,12 @@
 # Novedades de NuAnda Vigil
 
+## 0.20.0
+
+- Los archivos que VirusTotal no conoce se pueden enviar para un nuevo análisis (con clave Premium; sin clave, Vigil prepara el archivo y abre la página de subida).
+- Nuevo control de los cifrados obsoletos del servidor.
+- Los archivos anteriores se guardan en el ordenador.
+- Menos falsas alarmas.
+
 ## 0.19.0
 
 - Bloqueo con PIN: Vigil se bloquea solo después del tiempo que tú elijas.

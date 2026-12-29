@@ -142,7 +142,14 @@ In italiano, spagnolo, catalano e inglese.
 
 ## Novità
 
-**Versione attuale: 0.19.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+**Versione attuale: 0.20.0.** Tutte le versioni: [CHANGELOG.it.md](CHANGELOG.it.md).
+
+### 0.20.0
+
+- I file che VirusTotal non conosce si possono inviare per una nuova scansione (con chiave Premium; senza chiave Vigil prepara il file e apre la pagina di caricamento).
+- Nuovo controllo delle cifrature superate del server.
+- I file di prima si salvano sul computer.
+- Meno falsi allarmi.
 
 ### 0.19.0
 
@@ -161,14 +168,6 @@ In italiano, spagnolo, catalano e inglese.
 - Prova delle copie di sicurezza: Vigil le riapre e le rilegge per intero.
 - Problemi assegnati a ogni tecnico, con il loro stato.
 - Rapporti per tema in PDF, Excel, CSV, JSON e HTML, con i tuoi colori.
-
-### 0.17.0
-
-- Motori di ricerca: rileva spam in altre lingue, modifiche a robots.txt e alla sitemap e pagine nascoste a Google.
-- API del sito: avvisa se lascia alla vista di chiunque dati personali, password cifrate o messaggi di errore.
-- Server: controlla le regole del firewall, lo spazio, la memoria e il carico.
-- Database: ora anche SQLite, stored procedure, tabelle danneggiate e variazioni improvvise di utenti o contenuti.
-- La copia di sicurezza prosegue anche se l’antivirus elimina un file infetto, e ti dice quale manca.
 
 ## Hai trovato un errore o vuoi una funzione?
 

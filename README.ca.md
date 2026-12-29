@@ -137,7 +137,14 @@ En català, castellà, italià i anglès.
 
 ## Novetats
 
-**Versió actual: 0.19.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+**Versió actual: 0.20.0.** Totes les versions: [CHANGELOG.ca.md](CHANGELOG.ca.md).
+
+### 0.20.0
+
+- Els fitxers que VirusTotal no coneix es poden enviar per a una nova anàlisi (amb clau Premium; sense clau, Vigil prepara el fitxer i obre la pàgina de càrrega).
+- Nou control dels xifratges obsolets del servidor.
+- Els fitxers anteriors es desen a l’ordinador.
+- Menys falses alarmes.
 
 ### 0.19.0
 
@@ -156,14 +163,6 @@ En català, castellà, italià i anglès.
 - Prova de les còpies de seguretat: Vigil les torna a obrir i les llegeix senceres.
 - Problemes assignats a cada tècnic, amb el seu estat.
 - Informes per tema en PDF, Excel, CSV, JSON i HTML, amb els teus colors.
-
-### 0.17.0
-
-- Motors de cerca: detecta spam en altres idiomes, canvis a robots.txt i al sitemap, i pàgines amagades a Google.
-- API del lloc: avisa si deixa a la vista de tothom dades personals, contrasenyes xifrades o missatges d’error.
-- Servidor: revisa les regles del tallafoc, l’espai, la memòria i la càrrega.
-- Bases de dades: ara també SQLite, procediments emmagatzemats, taules malmeses i canvis bruscos d’usuaris o continguts.
-- La còpia de seguretat continua encara que l’antivirus elimini un fitxer infectat, i et diu quin falta.
 
 ## Has trobat un error o vols una funció?
 
